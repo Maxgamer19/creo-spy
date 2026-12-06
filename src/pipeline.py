@@ -7,6 +7,7 @@ import os
 from datetime import date
 from pathlib import Path
 
+import gspread
 import pandas as pd
 
 from src import sheets
@@ -41,9 +42,11 @@ def load_history(cfg: dict) -> pd.DataFrame | None:
         try:
             df = sheets.read_tab(sheet_id, TAB_ALL)
             return df.astype({"ad_id": str}) if not df.empty else None
-        except Exception as e:  # вкладки ще немає — перший запуск
-            log.info("історії в Sheets немає (%s)", e.__class__.__name__)
+        except gspread.WorksheetNotFound:  # тільки це = перший запуск
+            log.info("історії в Sheets ще немає — перший запуск")
             return None
+        # будь-яка інша помилка летить далі: інакше запис нижче перезаписав би
+        # таблицю лише свіжими даними і стер історію
     path = Path(cfg["paths"]["master_csv"])
     return pd.read_csv(path, dtype={"ad_id": str}) if path.exists() else None
 
@@ -52,6 +55,11 @@ def run(cfg: dict, offline_file: str | None = None) -> dict:
     today = date.today()
     paths = {k: Path(v) for k, v in cfg["paths"].items()}
     stats = {"remaining_views": None}
+
+    # 0. Перевірка доступу до Sheets ДО збору, щоб не витрачати views даремно
+    sheet_id = cfg.get("google_sheets", {}).get("sheet_id")
+    if sheets.is_configured(sheet_id):
+        sheets.check_access(sheet_id)
 
     # 1. Збір
     if offline_file:
@@ -88,7 +96,6 @@ def run(cfg: dict, offline_file: str | None = None) -> dict:
     slack = slack_message(fresh, cfg["slack_top_n"], today)
     save_slack(slack, paths["slack_file"])
 
-    sheet_id = cfg.get("google_sheets", {}).get("sheet_id")
     if sheets.is_configured(sheet_id):
         cols = lambda d: d[[c for c in OUT_COLS if c in d.columns]]
         sheets.write_tabs(sheet_id, {TAB_ALL: cols(df), TAB_TOP: cols(top),

@@ -15,9 +15,16 @@ log = logging.getLogger(__name__)
 
 
 def _client() -> gspread.Client:
-    raw = os.getenv("GOOGLE_CREDENTIALS")
+    raw = (os.getenv("GOOGLE_CREDENTIALS") or "").strip()
     if raw:
-        return gspread.service_account_from_dict(json.loads(raw))
+        if not raw.startswith("{"):  # часта помилка: скопіювали без фігурних дужок
+            raw = "{" + raw.rstrip(",") + "}"
+        try:
+            info = json.loads(raw)
+        except json.JSONDecodeError as e:
+            raise RuntimeError("GOOGLE_CREDENTIALS — некоректний JSON. Встав увесь вміст "
+                               f"service_account.json від {{ до }} ({e})") from None
+        return gspread.service_account_from_dict(info)
     path = os.getenv("GOOGLE_CREDENTIALS_FILE", "service_account.json")
     return gspread.service_account(filename=path)
 
@@ -54,6 +61,11 @@ def write_tabs(sheet_id: str, tabs: dict[str, pd.DataFrame]) -> None:
         ws.freeze(rows=1)
         ws.set_basic_filter()  # фільтри по конкуренту / типу / періоду прямо в Sheets
         log.info("Sheets: вкладка '%s' — %s рядків", title, len(rows) - 1)
+
+
+def check_access(sheet_id: str) -> None:
+    """Відкриває таблицю ДО збору: якщо доступу немає — падаємо, не витративши views."""
+    _client().open_by_key(sheet_id)
 
 
 def read_tab(sheet_id: str, title: str) -> pd.DataFrame:
