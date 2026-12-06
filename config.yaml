@@ -1,0 +1,40 @@
+# Налаштування збору. Змінюються без правок у коді.
+
+geos: [GB, AU, CL, AR]          # ГЕО (коди ISO). GB — пріоритетне
+priority_geo: GB                # для нього збираємо глибше
+game_types: [Slot]              # ai_gambling_game_type; список значень: GET /catalog/ai-filters
+ai_category: GAMBLING           # відсікає не-гемблінг (AI tyver плутав чохли "Sugar Rush" зі слотом)
+
+exclude:                        # власний стоп-лист на випадок помилок AI-розмітки
+  advertisers: [PopSockets, LIV Watches]     # назви сторінок (без урахування регістру)
+  cta: []  # правило по CTA вимкнено: клоаки гемблінгу виявляються теж ставлять "Shop now" :^
+
+long_livers:
+  min_active_days: 7            # мінімум днів у ротації
+  active_within_days: 0         # 0 = не фільтрувати за останньою активністю: у tyver вона
+                                # оновлюється з затримкою і дає 0 результатів. Статус беремо з is_active
+  pages: 1                      # сторінок на ГЕО (1 сторінка = до 60 креативів)
+  priority_geo_pages: 2         # сторінок для priority_geo
+
+new_creatives:
+  days: 7                       # "нові" = стартували за останні N днів
+  pages: 1
+
+top_n: 10                       # скільки довгожителів показувати
+max_per_advertiser: 2           # максимум місць у топі на одного конкурента
+slack_top_n: 5                  # скільки нових у "Slack"-повідомленні
+
+limits:
+  min_remaining_views: 1000     # не збирати, якщо квота views нижче
+  request_delay_sec: 2.6        # ліміт API: 4 запити / 10 с
+  max_retries: 3
+
+google_sheets:
+  sheet_id: "1upomsxOUy7FQ3v82kfGq9ouqYtITW2eAdPzbS50Fy18"                  # ID з посилання docs.google.com/spreadsheets/d/<ID>/edit
+
+paths:
+  raw_dir: data/raw             # сирі відповіді API
+  master_csv: output/ads.csv    # основна таблиця без дублікатів
+  top_csv: output/top_long_livers.csv
+  new_csv: output/new_7d.csv
+  slack_file: output/slack_top5.md

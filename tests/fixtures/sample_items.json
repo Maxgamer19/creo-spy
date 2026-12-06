@@ -1,0 +1,1602 @@
+[
+ {
+  "provider_id": "2000000000000000",
+  "provider_page_id": "700",
+  "provider_page_name": "Golden Spin 2",
+  "countries": [
+   "GB"
+  ],
+  "creation_time": "2026-11-28",
+  "first_active_date": "2026-11-28",
+  "last_active_date": "2026-12-02",
+  "activity_days_amount": 5,
+  "is_active": false,
+  "media_type": "IMAGE",
+  "bodies": [
+   "SYNTHETIC test ad 0 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land0.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "COIN_VOLCANO"
+  ],
+  "media": [
+   {
+    "filename": "f0.mp4",
+    "content_type": "image/jpeg",
+    "file_size": 1000000,
+    "duration": null,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c0",
+    "compressed_image_url": "https://example.com/p0.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000001",
+  "provider_page_id": "701",
+  "provider_page_name": "SOL7X Casino",
+  "countries": [
+   "GB"
+  ],
+  "creation_time": "2026-12-05",
+  "first_active_date": "2026-12-05",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 3,
+  "is_active": true,
+  "media_type": "IMAGE",
+  "bodies": [
+   "SYNTHETIC test ad 1 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land1.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "COIN_VOLCANO"
+  ],
+  "media": [
+   {
+    "filename": "f1.mp4",
+    "content_type": "image/jpeg",
+    "file_size": 1047514,
+    "duration": null,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c1",
+    "compressed_image_url": "https://example.com/p1.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000002",
+  "provider_page_id": "702",
+  "provider_page_name": "Coin Volcano",
+  "countries": [
+   "CL"
+  ],
+  "creation_time": "2026-12-05",
+  "first_active_date": "2026-12-05",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 3,
+  "is_active": true,
+  "media_type": "IMAGE",
+  "bodies": [
+   "SYNTHETIC test ad 2 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land2.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "BIG_BASS"
+  ],
+  "media": [
+   {
+    "filename": "f2.mp4",
+    "content_type": "image/jpeg",
+    "file_size": 1015838,
+    "duration": null,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c2",
+    "compressed_image_url": "https://example.com/p2.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000003",
+  "provider_page_id": "703",
+  "provider_page_name": "Lucky Reels UK",
+  "countries": [
+   "CL"
+  ],
+  "creation_time": "2026-12-02",
+  "first_active_date": "2026-12-02",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 6,
+  "is_active": true,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 3 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land3.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "GATES_OF_OLYMPUS"
+  ],
+  "media": [
+   {
+    "filename": "f3.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1071271,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c3",
+    "compressed_image_url": "https://example.com/p3.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000004",
+  "provider_page_id": "704",
+  "provider_page_name": "AussieSpin",
+  "countries": [
+   "AU"
+  ],
+  "creation_time": "2026-12-02",
+  "first_active_date": "2026-12-02",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 6,
+  "is_active": false,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 4 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land4.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "BIG_BASS"
+  ],
+  "media": [
+   {
+    "filename": "f4.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1079190,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c4",
+    "compressed_image_url": "https://example.com/p4.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000005",
+  "provider_page_id": "705",
+  "provider_page_name": "Ganadores Chile",
+  "countries": [
+   "GB"
+  ],
+  "creation_time": "2026-12-04",
+  "first_active_date": "2026-12-04",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 4,
+  "is_active": true,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 5 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land0.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "GATES_OF_OLYMPUS"
+  ],
+  "media": [
+   {
+    "filename": "f5.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1007919,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c5",
+    "compressed_image_url": "https://example.com/p5.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000006",
+  "provider_page_id": "700",
+  "provider_page_name": "Golden Spin 2",
+  "countries": [
+   "AR"
+  ],
+  "creation_time": "2026-11-28",
+  "first_active_date": "2026-11-28",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 10,
+  "is_active": true,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 6 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land1.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "BIG_BASS"
+  ],
+  "media": [
+   {
+    "filename": "f6.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1063352,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c6",
+    "compressed_image_url": "https://example.com/p6.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000007",
+  "provider_page_id": "701",
+  "provider_page_name": "SOL7X Casino",
+  "countries": [
+   "CL"
+  ],
+  "creation_time": "2026-10-28",
+  "first_active_date": "2026-10-28",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 41,
+  "is_active": true,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 7 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land2.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "BIG_BASS"
+  ],
+  "media": [
+   {
+    "filename": "f7.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1055433,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c7",
+    "compressed_image_url": "https://example.com/p7.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000008",
+  "provider_page_id": "702",
+  "provider_page_name": "Coin Volcano",
+  "countries": [
+   "AU"
+  ],
+  "creation_time": "2026-11-28",
+  "first_active_date": "2026-11-28",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 10,
+  "is_active": true,
+  "media_type": "IMAGE",
+  "bodies": [
+   "SYNTHETIC test ad 8 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land3.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "COIN_VOLCANO"
+  ],
+  "media": [
+   {
+    "filename": "f8.mp4",
+    "content_type": "image/jpeg",
+    "file_size": 1087109,
+    "duration": null,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c8",
+    "compressed_image_url": "https://example.com/p8.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000009",
+  "provider_page_id": "703",
+  "provider_page_name": "Lucky Reels UK",
+  "countries": [
+   "AR"
+  ],
+  "creation_time": "2026-11-26",
+  "first_active_date": "2026-11-26",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 12,
+  "is_active": true,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 9 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land4.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "BIG_BASS"
+  ],
+  "media": [
+   {
+    "filename": "f9.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1039595,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c9",
+    "compressed_image_url": "https://example.com/p9.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000010",
+  "provider_page_id": "704",
+  "provider_page_name": "AussieSpin",
+  "countries": [
+   "CL"
+  ],
+  "creation_time": "2026-12-04",
+  "first_active_date": "2026-12-04",
+  "last_active_date": "2026-12-08",
+  "activity_days_amount": 5,
+  "is_active": false,
+  "media_type": "IMAGE",
+  "bodies": [
+   "SYNTHETIC test ad 10 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land0.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "COIN_VOLCANO"
+  ],
+  "media": [
+   {
+    "filename": "f10.mp4",
+    "content_type": "image/jpeg",
+    "file_size": 1015838,
+    "duration": null,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c10",
+    "compressed_image_url": "https://example.com/p10.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000011",
+  "provider_page_id": "705",
+  "provider_page_name": "Ganadores Chile",
+  "countries": [
+   "GB"
+  ],
+  "creation_time": "2026-10-28",
+  "first_active_date": "2026-10-28",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 41,
+  "is_active": true,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 11 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land1.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "GATES_OF_OLYMPUS"
+  ],
+  "media": [
+   {
+    "filename": "f11.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1079190,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c11",
+    "compressed_image_url": "https://example.com/p11.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000012",
+  "provider_page_id": "700",
+  "provider_page_name": "Golden Spin 2",
+  "countries": [
+   "AR"
+  ],
+  "creation_time": "2026-11-14",
+  "first_active_date": "2026-11-14",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 24,
+  "is_active": true,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 12 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land2.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "GATES_OF_OLYMPUS"
+  ],
+  "media": [
+   {
+    "filename": "f12.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1039595,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c12",
+    "compressed_image_url": "https://example.com/p12.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000013",
+  "provider_page_id": "701",
+  "provider_page_name": "SOL7X Casino",
+  "countries": [
+   "AR"
+  ],
+  "creation_time": "2026-10-28",
+  "first_active_date": "2026-10-28",
+  "last_active_date": "2026-10-29",
+  "activity_days_amount": 2,
+  "is_active": false,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 13 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land3.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "GATES_OF_OLYMPUS"
+  ],
+  "media": [
+   {
+    "filename": "f13.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1031676,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c13",
+    "compressed_image_url": "https://example.com/p13.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000014",
+  "provider_page_id": "702",
+  "provider_page_name": "Coin Volcano",
+  "countries": [
+   "AR"
+  ],
+  "creation_time": "2026-12-04",
+  "first_active_date": "2026-12-04",
+  "last_active_date": "2026-12-10",
+  "activity_days_amount": 7,
+  "is_active": false,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 14 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land4.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "BIG_BASS"
+  ],
+  "media": [
+   {
+    "filename": "f14.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1031676,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c14",
+    "compressed_image_url": "https://example.com/p14.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000015",
+  "provider_page_id": "703",
+  "provider_page_name": "Lucky Reels UK",
+  "countries": [
+   "GB"
+  ],
+  "creation_time": "2026-11-12",
+  "first_active_date": "2026-11-12",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 26,
+  "is_active": true,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 15 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land0.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "BIG_BASS"
+  ],
+  "media": [
+   {
+    "filename": "f15.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1039595,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c15",
+    "compressed_image_url": "https://example.com/p15.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000016",
+  "provider_page_id": "704",
+  "provider_page_name": "AussieSpin",
+  "countries": [
+   "GB"
+  ],
+  "creation_time": "2026-11-14",
+  "first_active_date": "2026-11-14",
+  "last_active_date": "2026-11-15",
+  "activity_days_amount": 2,
+  "is_active": false,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 16 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land1.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "COIN_VOLCANO"
+  ],
+  "media": [
+   {
+    "filename": "f16.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1055433,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c16",
+    "compressed_image_url": "https://example.com/p16.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000017",
+  "provider_page_id": "705",
+  "provider_page_name": "Ganadores Chile",
+  "countries": [
+   "AR"
+  ],
+  "creation_time": "2026-11-26",
+  "first_active_date": "2026-11-26",
+  "last_active_date": "2026-11-28",
+  "activity_days_amount": 3,
+  "is_active": false,
+  "media_type": "IMAGE",
+  "bodies": [
+   "SYNTHETIC test ad 17 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land2.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "BIG_BASS"
+  ],
+  "media": [
+   {
+    "filename": "f17.mp4",
+    "content_type": "image/jpeg",
+    "file_size": 1047514,
+    "duration": null,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c17",
+    "compressed_image_url": "https://example.com/p17.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000018",
+  "provider_page_id": "700",
+  "provider_page_name": "Golden Spin 2",
+  "countries": [
+   "CL"
+  ],
+  "creation_time": "2026-12-04",
+  "first_active_date": "2026-12-04",
+  "last_active_date": "2026-12-08",
+  "activity_days_amount": 5,
+  "is_active": false,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 18 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land3.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "COIN_VOLCANO"
+  ],
+  "media": [
+   {
+    "filename": "f18.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1063352,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c18",
+    "compressed_image_url": "https://example.com/p18.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000019",
+  "provider_page_id": "701",
+  "provider_page_name": "SOL7X Casino",
+  "countries": [
+   "AR"
+  ],
+  "creation_time": "2026-11-12",
+  "first_active_date": "2026-11-12",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 26,
+  "is_active": true,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 19 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land4.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "BIG_BASS"
+  ],
+  "media": [
+   {
+    "filename": "f19.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1031676,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c19",
+    "compressed_image_url": "https://example.com/p19.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000020",
+  "provider_page_id": "702",
+  "provider_page_name": "Coin Volcano",
+  "countries": [
+   "GB"
+  ],
+  "creation_time": "2026-11-12",
+  "first_active_date": "2026-11-12",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 26,
+  "is_active": true,
+  "media_type": "IMAGE",
+  "bodies": [
+   "SYNTHETIC test ad 20 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land0.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "COIN_VOLCANO"
+  ],
+  "media": [
+   {
+    "filename": "f20.mp4",
+    "content_type": "image/jpeg",
+    "file_size": 1015838,
+    "duration": null,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c20",
+    "compressed_image_url": "https://example.com/p20.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000021",
+  "provider_page_id": "703",
+  "provider_page_name": "Lucky Reels UK",
+  "countries": [
+   "GB"
+  ],
+  "creation_time": "2026-12-02",
+  "first_active_date": "2026-12-02",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 6,
+  "is_active": true,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 21 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land1.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "BIG_BASS"
+  ],
+  "media": [
+   {
+    "filename": "f21.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1023757,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c21",
+    "compressed_image_url": "https://example.com/p21.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000022",
+  "provider_page_id": "704",
+  "provider_page_name": "AussieSpin",
+  "countries": [
+   "AU"
+  ],
+  "creation_time": "2026-12-02",
+  "first_active_date": "2026-12-02",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 6,
+  "is_active": true,
+  "media_type": "IMAGE",
+  "bodies": [
+   "SYNTHETIC test ad 22 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land2.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "BIG_BASS"
+  ],
+  "media": [
+   {
+    "filename": "f22.mp4",
+    "content_type": "image/jpeg",
+    "file_size": 1000000,
+    "duration": null,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c22",
+    "compressed_image_url": "https://example.com/p22.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000023",
+  "provider_page_id": "705",
+  "provider_page_name": "Ganadores Chile",
+  "countries": [
+   "CL"
+  ],
+  "creation_time": "2026-10-07",
+  "first_active_date": "2026-10-07",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 62,
+  "is_active": true,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 23 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land3.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "COIN_VOLCANO"
+  ],
+  "media": [
+   {
+    "filename": "f23.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1071271,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c23",
+    "compressed_image_url": "https://example.com/p23.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000024",
+  "provider_page_id": "700",
+  "provider_page_name": "Golden Spin 2",
+  "countries": [
+   "GB"
+  ],
+  "creation_time": "2026-10-07",
+  "first_active_date": "2026-10-07",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 62,
+  "is_active": true,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 24 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land4.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "BIG_BASS"
+  ],
+  "media": [
+   {
+    "filename": "f24.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1079190,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c24",
+    "compressed_image_url": "https://example.com/p24.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000025",
+  "provider_page_id": "701",
+  "provider_page_name": "SOL7X Casino",
+  "countries": [
+   "AR"
+  ],
+  "creation_time": "2026-10-07",
+  "first_active_date": "2026-10-07",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 62,
+  "is_active": true,
+  "media_type": "IMAGE",
+  "bodies": [
+   "SYNTHETIC test ad 25 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land0.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "COIN_VOLCANO"
+  ],
+  "media": [
+   {
+    "filename": "f25.mp4",
+    "content_type": "image/jpeg",
+    "file_size": 1047514,
+    "duration": null,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c25",
+    "compressed_image_url": "https://example.com/p25.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000026",
+  "provider_page_id": "702",
+  "provider_page_name": "Coin Volcano",
+  "countries": [
+   "AU"
+  ],
+  "creation_time": "2026-10-28",
+  "first_active_date": "2026-10-28",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 41,
+  "is_active": true,
+  "media_type": "IMAGE",
+  "bodies": [
+   "SYNTHETIC test ad 26 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land1.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "COIN_VOLCANO"
+  ],
+  "media": [
+   {
+    "filename": "f26.mp4",
+    "content_type": "image/jpeg",
+    "file_size": 1000000,
+    "duration": null,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c26",
+    "compressed_image_url": "https://example.com/p26.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000027",
+  "provider_page_id": "703",
+  "provider_page_name": "Lucky Reels UK",
+  "countries": [
+   "CL"
+  ],
+  "creation_time": "2026-11-28",
+  "first_active_date": "2026-11-28",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 10,
+  "is_active": true,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 27 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land2.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "GATES_OF_OLYMPUS"
+  ],
+  "media": [
+   {
+    "filename": "f27.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1007919,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c27",
+    "compressed_image_url": "https://example.com/p27.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000028",
+  "provider_page_id": "704",
+  "provider_page_name": "AussieSpin",
+  "countries": [
+   "GB"
+  ],
+  "creation_time": "2026-12-05",
+  "first_active_date": "2026-12-05",
+  "last_active_date": "2026-12-10",
+  "activity_days_amount": 6,
+  "is_active": false,
+  "media_type": "IMAGE",
+  "bodies": [
+   "SYNTHETIC test ad 28 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land3.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "BIG_BASS"
+  ],
+  "media": [
+   {
+    "filename": "f28.mp4",
+    "content_type": "image/jpeg",
+    "file_size": 1015838,
+    "duration": null,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c28",
+    "compressed_image_url": "https://example.com/p28.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000029",
+  "provider_page_id": "705",
+  "provider_page_name": "Ganadores Chile",
+  "countries": [
+   "AR"
+  ],
+  "creation_time": "2026-12-05",
+  "first_active_date": "2026-12-05",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 3,
+  "is_active": false,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 29 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land4.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "COIN_VOLCANO"
+  ],
+  "media": [
+   {
+    "filename": "f29.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1071271,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c29",
+    "compressed_image_url": "https://example.com/p29.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000030",
+  "provider_page_id": "700",
+  "provider_page_name": "Golden Spin 2",
+  "countries": [
+   "CL"
+  ],
+  "creation_time": "2026-11-26",
+  "first_active_date": "2026-11-26",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 12,
+  "is_active": true,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 30 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land0.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "BIG_BASS"
+  ],
+  "media": [
+   {
+    "filename": "f30.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1071271,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c30",
+    "compressed_image_url": "https://example.com/p30.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000031",
+  "provider_page_id": "701",
+  "provider_page_name": "SOL7X Casino",
+  "countries": [
+   "AR"
+  ],
+  "creation_time": "2026-12-04",
+  "first_active_date": "2026-12-04",
+  "last_active_date": "2026-12-08",
+  "activity_days_amount": 5,
+  "is_active": false,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 31 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land1.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "BIG_BASS"
+  ],
+  "media": [
+   {
+    "filename": "f31.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1055433,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c31",
+    "compressed_image_url": "https://example.com/p31.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000032",
+  "provider_page_id": "702",
+  "provider_page_name": "Coin Volcano",
+  "countries": [
+   "CL"
+  ],
+  "creation_time": "2026-11-26",
+  "first_active_date": "2026-11-26",
+  "last_active_date": "2026-11-27",
+  "activity_days_amount": 2,
+  "is_active": false,
+  "media_type": "IMAGE",
+  "bodies": [
+   "SYNTHETIC test ad 32 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land2.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "GATES_OF_OLYMPUS"
+  ],
+  "media": [
+   {
+    "filename": "f32.mp4",
+    "content_type": "image/jpeg",
+    "file_size": 1087109,
+    "duration": null,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c32",
+    "compressed_image_url": "https://example.com/p32.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000033",
+  "provider_page_id": "703",
+  "provider_page_name": "Lucky Reels UK",
+  "countries": [
+   "AU"
+  ],
+  "creation_time": "2026-11-26",
+  "first_active_date": "2026-11-26",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 12,
+  "is_active": true,
+  "media_type": "IMAGE",
+  "bodies": [
+   "SYNTHETIC test ad 33 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land3.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "GATES_OF_OLYMPUS"
+  ],
+  "media": [
+   {
+    "filename": "f33.mp4",
+    "content_type": "image/jpeg",
+    "file_size": 1087109,
+    "duration": null,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c33",
+    "compressed_image_url": "https://example.com/p33.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000034",
+  "provider_page_id": "704",
+  "provider_page_name": "AussieSpin",
+  "countries": [
+   "CL"
+  ],
+  "creation_time": "2026-12-05",
+  "first_active_date": "2026-12-05",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 3,
+  "is_active": true,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 34 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land4.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "COIN_VOLCANO"
+  ],
+  "media": [
+   {
+    "filename": "f34.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1063352,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c34",
+    "compressed_image_url": "https://example.com/p34.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000035",
+  "provider_page_id": "705",
+  "provider_page_name": "Ganadores Chile",
+  "countries": [
+   "CL"
+  ],
+  "creation_time": "2026-10-07",
+  "first_active_date": "2026-10-07",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 62,
+  "is_active": true,
+  "media_type": "IMAGE",
+  "bodies": [
+   "SYNTHETIC test ad 35 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land0.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "GATES_OF_OLYMPUS"
+  ],
+  "media": [
+   {
+    "filename": "f35.mp4",
+    "content_type": "image/jpeg",
+    "file_size": 1095028,
+    "duration": null,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c35",
+    "compressed_image_url": "https://example.com/p35.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000036",
+  "provider_page_id": "700",
+  "provider_page_name": "Golden Spin 2",
+  "countries": [
+   "CL"
+  ],
+  "creation_time": "2026-12-04",
+  "first_active_date": "2026-12-04",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 4,
+  "is_active": true,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 36 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land1.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "COIN_VOLCANO"
+  ],
+  "media": [
+   {
+    "filename": "f36.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1031676,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c36",
+    "compressed_image_url": "https://example.com/p36.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000037",
+  "provider_page_id": "701",
+  "provider_page_name": "SOL7X Casino",
+  "countries": [
+   "CL"
+  ],
+  "creation_time": "2026-11-14",
+  "first_active_date": "2026-11-14",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 24,
+  "is_active": true,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 37 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land2.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "GATES_OF_OLYMPUS"
+  ],
+  "media": [
+   {
+    "filename": "f37.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1063352,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c37",
+    "compressed_image_url": "https://example.com/p37.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000038",
+  "provider_page_id": "702",
+  "provider_page_name": "Coin Volcano",
+  "countries": [
+   "AU"
+  ],
+  "creation_time": "2026-11-28",
+  "first_active_date": "2026-11-28",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 10,
+  "is_active": true,
+  "media_type": "IMAGE",
+  "bodies": [
+   "SYNTHETIC test ad 38 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land3.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "COIN_VOLCANO"
+  ],
+  "media": [
+   {
+    "filename": "f38.mp4",
+    "content_type": "image/jpeg",
+    "file_size": 1095028,
+    "duration": null,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c38",
+    "compressed_image_url": "https://example.com/p38.jpg"
+   }
+  ]
+ },
+ {
+  "provider_id": "2000000000000039",
+  "provider_page_id": "703",
+  "provider_page_name": "Lucky Reels UK",
+  "countries": [
+   "AU"
+  ],
+  "creation_time": "2026-11-12",
+  "first_active_date": "2026-11-12",
+  "last_active_date": "2026-12-07",
+  "activity_days_amount": 26,
+  "is_active": true,
+  "media_type": "VIDEO",
+  "bodies": [
+   "SYNTHETIC test ad 39 250 FREE SPINS"
+  ],
+  "link_titles": [
+   "Welcome bonus"
+  ],
+  "cta": "Play Game",
+  "target_url": "https://land4.example.com/",
+  "domain_zone": ".com",
+  "vertical_subcategories": [
+   "GATES_OF_OLYMPUS"
+  ],
+  "media": [
+   {
+    "filename": "f39.mp4",
+    "content_type": "video/mp4",
+    "file_size": 1023757,
+    "duration": 20.0,
+    "dimensions": {
+     "width": 720,
+     "height": 1280
+    },
+    "url": "https://example.com/c39",
+    "compressed_image_url": "https://example.com/p39.jpg"
+   }
+  ]
+ }
+]
