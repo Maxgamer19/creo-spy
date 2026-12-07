@@ -4,7 +4,8 @@
 import json
 import logging
 import os
-from datetime import date
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 import gspread
@@ -19,6 +20,7 @@ from src.rank import add_metrics, new_creatives, top_long_livers
 log = logging.getLogger(__name__)
 
 TAB_ALL, TAB_TOP, TAB_NEW = "Усі креативи", "Топ довгожителі", "Нові за 7 днів"
+KYIV = ZoneInfo("Europe/Kyiv")
 
 
 def apply_exclusions(df: pd.DataFrame, ex: dict) -> pd.DataFrame:
@@ -51,8 +53,9 @@ def load_history(cfg: dict) -> pd.DataFrame | None:
     return pd.read_csv(path, dtype={"ad_id": str}) if path.exists() else None
 
 
-def run(cfg: dict, offline_file: str | None = None) -> dict:
-    today = date.today()
+def run(cfg: dict, offline_file: str | None = None,
+        skip_if_updated_since: datetime | None = None) -> dict:
+    today = datetime.now(KYIV).date()
     paths = {k: Path(v) for k, v in cfg["paths"].items()}
     stats = {"remaining_views": None}
 
@@ -60,6 +63,13 @@ def run(cfg: dict, offline_file: str | None = None) -> dict:
     sheet_id = cfg.get("google_sheets", {}).get("sheet_id")
     if sheets.is_configured(sheet_id):
         sheets.check_access(sheet_id)
+        # ранковий розклад має кілька спроб: якщо одна вже зібрала дані — решта
+        # виходять одразу, не витрачаючи views
+        if skip_if_updated_since:
+            last = sheets.read_meta(sheet_id).get("last_update")
+            if last and datetime.fromisoformat(last) >= skip_if_updated_since:
+                log.info("дані вже оновлені сьогодні (%s) — пропускаю збір", last)
+                return {"stats": {"skipped": True, "last_update": last}}
 
     # 1. Збір
     if offline_file:
@@ -101,6 +111,12 @@ def run(cfg: dict, offline_file: str | None = None) -> dict:
         sheets.write_tabs(sheet_id, {TAB_ALL: cols(df), TAB_TOP: cols(top),
                                      TAB_NEW: cols(fresh)})
         stats["sheets"] = True
+        if not offline_file:  # час фіксуємо лише для реального збору
+            sheets.write_meta(sheet_id, {
+                "last_update": datetime.now(KYIV).isoformat(timespec="seconds"),
+                "views_spent": stats.get("views_spent"),
+                "remaining_views": stats.get("remaining_views"),
+                "total": len(df)})
 
     stats.update(total=len(df), top=len(top), new_7d=len(fresh))
     log.info("готово: %s", stats)

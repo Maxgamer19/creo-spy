@@ -38,6 +38,14 @@ if pwd and not st.session_state.get("auth_ok"):
     st.stop()
 
 
+@st.cache_data(ttl=600)
+def load_meta() -> dict:
+    try:
+        return sheets.read_meta(SHEET_ID)
+    except Exception:
+        return {}
+
+
 @st.cache_data(ttl=600, show_spinner="Завантажую дані…")
 def load_data() -> pd.DataFrame:
     if sheets.is_configured(SHEET_ID):
@@ -69,10 +77,13 @@ if c1.button("🔄 Оновити зараз", type="primary"):
             st.success(f"Готово: {s['total']} креативів у таблиці, нових за запуск: "
                        f"{s['added']}, залишок views: {s['remaining_views']}")
             load_data.clear()
+            load_meta.clear()
         except Exception as e:
             st.error(f"Не вдалося оновити: {e}")
 if sheets.is_configured(SHEET_ID):
-    c2.markdown(f"[Відкрити Google Sheets](https://docs.google.com/spreadsheets/d/{SHEET_ID})")
+    last = load_meta().get("last_update", "")
+    c2.markdown(f"[Відкрити Google Sheets](https://docs.google.com/spreadsheets/d/{SHEET_ID})"
+                + (f"  \nОстаннє оновлення: **{last[:16].replace('T', ' ')}** (Київ)" if last else ""))
 
 df = load_data()
 if df.empty:

@@ -72,3 +72,25 @@ def read_tab(sheet_id: str, title: str) -> pd.DataFrame:
     ws = _client().open_by_key(sheet_id).worksheet(title)
     # numericise_ignore=["all"]: читаємо як рядки, щоб ID не перетворились на числа
     return pd.DataFrame(ws.get_all_records(numericise_ignore=["all"]))
+
+
+# ---- службова вкладка: час останнього успішного оновлення ----
+META_TAB = "Службове"
+
+
+def read_meta(sheet_id: str) -> dict:
+    try:
+        ws = _client().open_by_key(sheet_id).worksheet(META_TAB)
+    except gspread.WorksheetNotFound:
+        return {}
+    return {row[0]: row[1] for row in ws.get_all_values() if len(row) >= 2}
+
+
+def write_meta(sheet_id: str, meta: dict) -> None:
+    book = _client().open_by_key(sheet_id)
+    try:
+        ws = book.worksheet(META_TAB)
+    except gspread.WorksheetNotFound:
+        ws = book.add_worksheet(META_TAB, rows=10, cols=2)
+    ws.clear()
+    ws.update([[k, str(v)] for k, v in meta.items()], value_input_option="RAW")
