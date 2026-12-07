@@ -2,7 +2,12 @@ name: Щоденний збір креативів
 
 on:
   schedule:
-    - cron: "17 6 * * *"   # щодня о 06:17 UTC (08:17 за Києвом)
+    # GitHub не гарантує точний час і може пропустити запуск у пікове навантаження,
+    # тому 3 спроби; друга і третя пропускаються, якщо дані вже зібрані (0 views).
+    # UTC: 04:47 / 05:17 / 05:47 = 06:47 / 07:17 / 07:47 за Києвом взимку (влітку +1 год)
+    - cron: "47 4 * * *"
+    - cron: "17 5 * * *"
+    - cron: "47 5 * * *"
   workflow_dispatch:       # кнопка "Run workflow" для ручного запуску
 
 jobs:
@@ -15,7 +20,7 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: pip install -r requirements.txt
-      - run: python main.py
+      - run: python main.py ${{ github.event_name == 'schedule' && '--once-per-morning' || '' }}
         env:
           TYVER_API_KEY: ${{ secrets.TYVER_API_KEY }}
           GOOGLE_CREDENTIALS: ${{ secrets.GOOGLE_CREDENTIALS }}
